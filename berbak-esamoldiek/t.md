@@ -1743,7 +1743,7 @@ Onomatopeiazko hitz hau, deklinatu eta adberbio forman ere erabiltzen da:
 
 Azkuek jaso du forma hau baina badirudi, erabileran ez dela hain arrunta esanahi honetaz, Bermeon normalki erabiltzen da.
 
-Kasu honetan izenaren funtzioa betazen du.
+Kasu honetan izenaren funtzioa betetzen du.
 
 # TXISTADAKA
 
