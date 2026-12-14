@@ -1699,12 +1699,12 @@ Egurraren biruta. Konparazioan kizkurra den edozer.
 - *txirloratute itxi dost ulie permanentiegaz*
 - *beko txirlorai useiñe bota tsazu?*
 
-# TXIRRIBOTUEK
+# TXIRRIBORRUEK / TXIRRIBOTUEK
 
 Zirriborroak.
 
 - *txirribotoz beteta topa dotez koademo guztidxek*
-- *dibujuek eitxeko esan da txirriborroz bete etzie*
+- *marrazkidxek eitxeko esan da txirriborrukaz bete etzie*
 
 # TXIRRIDXE
 
