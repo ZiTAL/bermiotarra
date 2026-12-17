@@ -1798,6 +1798,22 @@ Zakila deskribatzeko dagoen hitzetariko bat dugu. Beste askotan bezala, arrain b
 - *atara txitxarrue ikusteko zelan dakozun ori granue*
 - *enebada! txitxarrue alperrikaldute dakozu*
 
+# TXITXARRO MARIKOIE
+
+Txitxarro handia.
+
+- *estadidxo mandue dako, baie txitxarro marikoielakue da, poparik bez eztako txo*
+- *titidxek bai baie popie non dako ba, txitxarro marikoielakue da*
+- *ojalateruen semiek txitxarro marikoielakue da, baie haulan da guztiz be andobue*
+
+# TXITXARRO MARIKOIEN GORPUTZE
+
+Lepo zabala eta ipurdi txikia duen pertsona.
+
+- *arrantzen jun diez eta haulako txitxarro marikoi mando batzukaz etor diez*
+- *zelako txitxarro matxue, txitxarro marikoieri!*
+- *txitxarro txikitxuek niri ez dastez gustaten, niri ekau txitxarro marikoie edo ezebez*
+
 # TXITXEMARKA / TXITXIMARKA / TXITXUMARKA
 
 Atzamarka egin. Txatxamurka egin.
